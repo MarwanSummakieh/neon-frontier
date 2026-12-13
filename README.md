@@ -4,7 +4,7 @@
 
 A single-player military RTS with two original factions, 52 unit and structure variants, and a contested river valley. Establish supply lines, develop your technology, and break through the enemy defenses in a complete skirmish from deployment to victory.
 
-[**Download Windows installer · v0.1.0**](https://github.com/MarwanSummakieh/CnCGenerals-2026-09-05_23-08-25/releases/download/v0.1.0/NeonFrontier-0.1.0-Windows-Setup.exe) · [**Portable Windows x64 ZIP**](https://github.com/MarwanSummakieh/CnCGenerals-2026-09-05_23-08-25/releases/download/v0.1.0/NeonFrontier-0.1.0-Windows-x64.zip) · [Latest release](https://github.com/MarwanSummakieh/CnCGenerals-2026-09-05_23-08-25/releases/latest)
+[**Download Windows installer · v0.1.0**](https://github.com/MarwanSummakieh/neon-frontier/releases/download/v0.1.0/NeonFrontier-0.1.0-Windows-Setup.exe) · [**Portable Windows x64 ZIP**](https://github.com/MarwanSummakieh/neon-frontier/releases/download/v0.1.0/NeonFrontier-0.1.0-Windows-x64.zip) · [Latest release](https://github.com/MarwanSummakieh/neon-frontier/releases/latest)
 
 ![Four aircraft parked on their own pads beside the airfield runway, with the live command interface.](Documentation/Screenshots/airfield.png)
 
@@ -85,8 +85,8 @@ The project uses **Unity 6000.3.10f1**, the Universal Render Pipeline and the In
 
 ```sh
 git lfs install
-git clone https://github.com/MarwanSummakieh/CnCGenerals-2026-09-05_23-08-25.git
-cd CnCGenerals-2026-09-05_23-08-25
+git clone https://github.com/MarwanSummakieh/neon-frontier.git
+cd neon-frontier
 git lfs pull
 ```
 
